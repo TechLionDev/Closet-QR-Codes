@@ -5,7 +5,7 @@ import Fuse from 'fuse.js';
 import Loading from './loading';
 import PocketBase from 'pocketbase'
 import Modal from './Modal';
-const pb = new PocketBase('https://servants-room-qr-codes.pockethost.io');
+const pb = new PocketBase('https://servants-room-qr-codes.ph.techlion.dev');
 pb.autoCancellation(false);
 export default function ClosetContents({ COLOR }) {
     const [searchTerm, setSearchTerm] = useState('');
